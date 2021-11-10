@@ -1,0 +1,1 @@
+Welcome to the dualityEngine wiki, where we (okay, to be fair, it's mostly dualityDev) document the features of dualityEngine and how to appropriately use them to develop your game(s) (if you decide to. but why not? if you don't, dualityDev will be sad. you don't want her sad, right?)!
